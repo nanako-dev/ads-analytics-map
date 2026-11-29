@@ -3,7 +3,7 @@
 <title>型13 LPを輪に載せる｜運用の地図</title>
 
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="../assets/site.css?v=1795974970">
+<link rel="stylesheet" href="../assets/site.css?v=1795978365">
 </head><body>
 <div class="signal">非公式の個人メモ · 知識ベースから 2026-11-30 に作成</div>
 <header class="nav"><div class="nav-in"><a class="brand" href="../index.html"><i></i>運用の地図</a><nav><a href="../index.html">入口</a><a href="../shindan/index.html">症状</a><a href="../kata/index.html" class="on">判断の型</a><a href="../shikiichi.html">しきい値</a><a href="../shiyou.html">規則</a><a href="../yogo.html">用語</a><a href="../mondai.html">問題</a><a href="../menu/index.html">メニュー</a><a href="../check/index.html">点検</a><a href="../sim/index.html">試算</a><a href="../kaisetsu/index.html">解説</a><a href="../baitai/index.html">媒体</a><a href="../mcp.html">MCP</a><a href="../search.html">検索</a></nav></div></header>
@@ -93,7 +93,7 @@
 
 <h3 id="s7-1" class="k3"><span class="hn">7-1.</span>LP は機械の材料でもある</h3>
 
-<ul><li>テキストのカスタマイズ（材-12）は、LP・広告・キーワードから、見出しと説明文を作ります。最終ページ URL の拡張（材-15）は、検索に合う別ページへ着地させます。どちらも、LP の中身を材料にします（<a class="ref" href="../kaisetsu/03.html#s1">03§1</a>、<a class="ref" href="../kata/05.html#s3-3">型05§3-3</a>）。最終ページ URL の拡張には、テキストのカスタマイズがオンであることが要ります（<a class="ref" href="../shiyou.html#R-自動化-004">R-自動化-004</a><span class="ev">公式</span>）</li><li>LP が変われば、生成された文面は 48 時間以内に更新されます。元のソースが変われば、自動で外れます（<a class="ref" href="../kaisetsu/03.html#s15">03§15-1</a><span class="ev">公式</span>）。だから、LP の変更は、着地後の体験だけでなく、出る広告文とマッチングも変えます。変更日から W のあいだは、検索語句と、生成された文面の中身も見ます（<a class="ref" href="../kata/08.html#規材-15">規材-15</a>）</li></ul>
+<ul><li>テキストのカスタマイズ（材-12）は、LP・広告・キーワードから、見出しと説明文を作ります。最終ページ URL の拡張（材-15）は、検索に合う別ページへ着地させます。どちらも、LP の中身を材料にします（<a class="ref" href="../kaisetsu/03.html#s1">03§1</a>、<a class="ref" href="../kata/05.html#s3-3">型05§3-3</a>）。最終ページ URL の拡張には、テキストのカスタマイズがオンであることが要ります（<a class="ref" href="../shiyou.html#R-自動化-004">R-自動化-004</a><span class="ev">公式</span>）</li><li>LP が変われば、生成された文面は 48 時間以内に更新されます。元のソースが変われば、自動で外れます（<a class="ref" href="../kaisetsu/03.html#s2">03§2</a><span class="ev">公式</span>）。だから、LP の変更は、着地後の体験だけでなく、出る広告文とマッチングも変えます。変更日から W のあいだは、検索語句と、生成された文面の中身も見ます（<a class="ref" href="../kata/08.html#規材-15">規材-15</a>）</li></ul>
 <h3 id="s7-2" class="k3"><span class="hn">7-2.</span>分かっていないこと</h3>
 
 <p><b>ブラウザ側で差し替えた内容を、AdsBot や文面生成が読むかどうかは、公式に記載がありません<span class="ev">未確認</span></b>（<a class="ref" href="../kaisetsu/03.html#s0">03§0</a>、<a class="ref" href="../kaisetsu/43.html#s6">43§6-2</a>、94_裏取りの記録_41-44 の 2-1）。読むとも読まないとも、言い切りません。この点にたよらない形で設計します。</p>
@@ -101,8 +101,8 @@
 <ul><li>前提を欠いたまま、AI 最大化設定のサブスイッチがオンになっていることがあります（どのページに着いても耐えられない、サンクスページを除外していない。<a class="ref" href="../kata/05.html#s4">型05§4</a> の材-15 の行）。その場合は、オフにしてよいです（<a class="ref" href="../kata/08.html#規囲-17">規囲-17</a>）。オフにするのは、囲う・渡す類の変更です。だから、その日を記録し、LP のテストとは別の窓として扱います<span class="ev">推論</span></li><li>AI 最大化設定のテストを走らせている間は、LP のテストを重ねません（§4-2 の ③、<a class="ref" href="../kaisetsu/43.html#s8">43§8-1</a>）</li></ul>
 <h3 id="s7-3" class="k3"><span class="hn">7-3.</span>確かめ方</h3>
 
-<p>確かめる道は、自社での実験だけです（94_裏取りの記録_41-44 の 2-1）。手順は、<a class="ref" href="../kaisetsu/03.html#s15">03§15-3</a>・§15-4 にあります（ツールがロボットを対象にするか → プレビューで 3 つの URL を比べる → 本番で目印を追う → 描画の合図）。さらに、<a class="ref" href="../kaisetsu/43.html#s6">43§6-4</a> に追加があります（ツールのボット除外の種類、自社のアクセス記録、サーバー側で同じ問いを消す、最低 4 週間）。</p>
-<ul><li>言える結論は、「このサイト・この時期・このツールの設定では」までです（<a class="ref" href="../kaisetsu/03.html#s15">03§15-4</a>、<a class="ref" href="../kaisetsu/43.html#s6">43§6-4</a>）。仕様として一般化してはいけません。確かめ終わるまでは、§7-2 の「依らない設計」で進めます</li></ul>
+<p>確かめる道は、自社での実験だけです（94_裏取りの記録_41-44 の 2-1）。手順は、<a class="ref" href="../kaisetsu/43.html#s6">43§6-4</a> にあります（ツールがロボットを対象にするか → プレビューで 3 つの URL を比べる → 本番で目印を追う → 描画の合図）。同じ所に追加もあります（ツールのボット除外の種類、自社のアクセス記録、サーバー側で同じ問いを消す、最低 4 週間）。</p>
+<ul><li>言える結論は、「このサイト・この時期・このツールの設定では」までです（<a class="ref" href="../kaisetsu/43.html#s6">43§6-4</a>）。仕様として一般化してはいけません。確かめ終わるまでは、§7-2 の「依らない設計」で進めます</li></ul>
 <h2 id="s8" class="k2"><span class="hn">§8</span>計測: LP を作り替えたときの点検</h2>
 
 <h3 id="s8-1" class="k3"><span class="hn">8-1.</span>段階の見方を、状1 の検査につなぐ</h3>
