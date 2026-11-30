@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Curve fit | Ad Ops Map</title>
+
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="../assets/site.css?v=1796014155">
+<link rel="alternate" hreflang="ja" href="../../sim/kyokusen.html"><link rel="alternate" hreflang="en" href="../sim/kyokusen.html">
+</head><body>
+<div class="signal">Unofficial personal notes · built 2026-11-30 from the knowledge base · Based on checks done in Japan (Japanese help pages and ad screens). Rules can differ in your country.</div>
+<header class="nav"><div class="nav-in"><a class="brand" href="../index.html"><i></i>Ad Ops Map</a><nav><a href="../index.html">Home</a><a href="../shindan/index.html">Symptoms</a><a href="../kata/index.html">Playbook</a><a href="../shikiichi.html">Thresholds</a><a href="../shiyou.html">Rules</a><a href="../../yogo.html" hreflang="ja">Glossary<span class="ja-only" lang="en"> (JA)</span></a><a href="../../mondai.html" hreflang="ja">Quiz<span class="ja-only" lang="en"> (JA)</span></a><a href="../menu/index.html">Menu</a><a href="../../check/index.html" hreflang="ja">Check<span class="ja-only" lang="en"> (JA)</span></a><a href="../sim/index.html" class="on">Simulator</a><a href="../kaisetsu/index.html">Notes</a><a href="../baitai/index.html">Platforms</a><a href="../mcp.html">MCP</a><a href="../../search.html" hreflang="ja">Search<span class="ja-only" lang="en"> (JA)</span></a></nav><a class="lang-sw" href="../../sim/kyokusen.html" hreflang="ja" lang="ja" data-lang="ja" title="Go to this page in Japanese"><span>JA</span> 日本語</a></div></header>
+<main><p class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Simulator</a> / 近似曲線</p><section class="sim-hero"><div><p class="tag">[ Estimate / 03 ]</p><h1>Curve fit</h1><p class="lead">Fits 3 forms to monthly data points of ad spend and clicks, conversions, and so on. Picks the best-fitting form by R², and lets you send S, where returns start to slow, to the other 2 estimates.</p></div><div class="sim-hfig"><svg viewBox="0 0 240 150" class="sim-mini" aria-hidden="true"><line x1="20" y1="128" x2="228" y2="128" stroke="#000"/><line x1="20" y1="20" x2="20" y2="128" stroke="#000"/><line x1="20" y1="32" x2="228" y2="32" stroke="#909A8B" stroke-dasharray="3 3"/><text x="226" y="27" font-size="9" text-anchor="end" font-family="Chivo Mono,monospace">Cap c</text><polyline points="20.0,128.0 26.0,120.1 32.0,112.9 38.0,106.2 44.0,100.1 50.0,94.5 56.0,89.4 62.0,84.7 68.0,80.4 74.0,76.4 80.0,72.7 86.0,69.4 92.0,66.3 98.0,63.5 104.0,60.9 110.0,58.5 116.0,56.4 122.0,54.4 128.0,52.5 134.0,50.8 140.0,49.3 146.0,47.9 152.0,46.6 158.0,45.4 164.0,44.3 170.0,43.3 176.0,42.3 182.0,41.5 188.0,40.7 194.0,40.0 200.0,39.3 206.0,38.7 212.0,38.2 218.0,37.7 224.0,37.2 230.0,36.8" fill="none" stroke="#0B8F45" stroke-width="2.5"/><circle cx="30" cy="118" r="4" fill="#fff" stroke="#000"/><circle cx="62" cy="92" r="4" fill="#fff" stroke="#000"/><circle cx="92" cy="74" r="4" fill="#fff" stroke="#000"/><circle cx="124" cy="60" r="4" fill="#fff" stroke="#000"/><circle cx="156" cy="52" r="4" fill="#fff" stroke="#000"/><circle cx="186" cy="46" r="4" fill="#fff" stroke="#000"/><text x="124" y="146" font-size="9" text-anchor="middle" fill="#676E64" font-family="Chivo Mono,monospace">Monthly ad spend →</text></svg></div></section><p class="sim-local"><b>Everything you enter is calculated only in your browser.</b>Nothing is sent anywhere. It's cleared when you close the page. The formulas are the same as the tools in the Ad Ops MCP (ads-mcp), and we checked that they give the same numbers.</p>
+<div class="sim-grid">
+<div class="sim-form">
+<div class="sb sb-main">
+ <div class="sg2">
+  <label class="sf"><span class="sl">Vertical axis (value to fit)</span><span class="si"><select id="yk"><option>Clicks</option><option>Impressions</option><option>Conversions</option></select></span></label>
+ </div>
+ <div class="sim-tw"><table class="sim-edit" id="pts"><thead><tr><th>Month</th><th>Ad spend (yen)</th><th id="yh">Clicks</th><th></th></tr></thead><tbody></tbody></table></div>
+ <div class="sb-act"><button type="button" class="btn ghost sm" id="add-p">+ Add point</button><button type="button" class="btn ghost sm" id="clr-p">Remove point</button></div>
+ <details class="sb-paste"><summary>Paste from a spreadsheet</summary><p class="sb-note">Paste one row per line as "month, ad spend, value" or "ad spend, value," separated by tabs or commas.</p>
+ <textarea id="paste" rows="5" placeholder="2026-01	80000	700"></textarea><button type="button" class="btn sm" id="do-paste">Replace with these points</button></details>
+ <p class="sb-note">The initial sample points were made to check the calculations. They are not numbers from a real account.</p>
+</div>
+</div>
+<aside class="sim-known" aria-live="polite"><p class="kh">Fit</p><div id="fit-known"></div></aside>
+</div>
+<section class="sec" id="fig"><p class="num">01</p><div><h2>Points and curve</h2><div id="fit-fig"></div></div></section>
+<section class="sec" id="pass"><p class="num">02</p><div><h2>Send to other estimates</h2><div id="fit-pass"></div></div></section>
+<section class="sec" id="shiki"><p class="num">03</p><div><h2>Formulas and how the form is chosen</h2><div class="sim-fx"><div><b>Proportional</b><span>y = a × ad spend</span></div><div><b>Saturation</b><span>y = c × ad spend ÷ (ad spend + b). b is the monthly ad spend that reaches half of cap c</span></div><div><b>Slowing</b><span>y = c × (1 − e^(−ad spend ÷ S)). r = c ÷ S is the return per yen at the start</span></div><div><b>R² (coefficient of determination)</b><span>1 − (sum of squared residuals ÷ sum of squared deviations from the mean). Closer to 1 means a better fit</span></div><div><b>How it searches</b><span>b and S are searched over 400 values on a log scale, from 1/100 to 100x the highest monthly spend. For each, c is the value with the smallest squared error</span></div></div><ul class="sim-list">
+<li>With fewer than 4 points, no fit is made.</li>
+<li>The saturation form is chosen only when its R² is at least 0.02 higher than proportional. If the difference is small, simple proportional is used.</li>
+<li>If R² is below 0.3, the fit is weak, so don't base budgets on this curve. Check whether what you ran (campaign types, messaging, bidding) changed by month. Then split the period or fit again with a different value.</li>
+<li>0.3–0.6 is moderate. You can use it as a rough guide to the shape, but read the point where returns level off as a range.</li>
+<li>Anything outside the range of points is an extrapolation. It is lightly shaded in the chart.</li></ul></div></section>
+<section class="sec" id="src"><p class="num">04</p><div><h2>Source</h2><ul class="sim-src"><li>Approach: knowledge base 20 (how to estimate budgets) §2-2</li><li>Tools with the same formulas: <a href='https://github.com/nanako-dev/ochinana-ads-mcp' rel='noopener'>ads-mcp</a> / <code>fit_response_curve</code>(It can also read monthly results from a Google Ads account and fit them. Read-only)</li></ul></div></section>
+<script src="../assets/sim-engine.js?v=1796014139"></script><script src="../assets/sim-ui.js?v=1796014139"></script>
+
+</main>
+<footer class="dir"><div class="dir-in"><div class="dir-brand"><a class="brand" href="../index.html"><i></i>Ad Ops Map</a><p>Notes that organize ad operations knowledge so you can look it up in figures and tables.</p></div><div class="dir-cols"><div><p>A number moved</p><a href="../shindan/index.html">All symptoms</a><a href="../shindan/L3-CVR-down.html">CVR went down</a><a href="../shindan/L3-CPA-up.html">CPA went up</a><a href="../shindan/L1-IMP-down.html">Impressions went down</a></div><div><p>Decide</p><a href="../menu/index.html">Choosing campaign types</a><a href="../../check/index.html" hreflang="ja">Pre-launch check<span class="ja-only" lang="en"> (Japanese)</span></a><a href="../kata/index.html">14 Playbook chapters</a><a href="../kata/06.html">State diagnosis</a><a href="../kata/07.html">Priorities</a><a href="../kata/08.html">Decision rules</a><a href="../kata/10.html">The problem-solving playbook</a></div><div><p>Numbers and specs</p><a href="../shikiichi.html">Thresholds</a><a href="../kata/90.html">List of equations</a><a href="../shiyou.html">Spec rules</a><a href="../../dekiru.html" hreflang="ja">Can / can't quick view<span class="ja-only" lang="en"> (Japanese)</span></a><a href="../kata/92.html">Conflicts and rulings</a><a href="../../kata/93.html" hreflang="ja">Open questions<span class="ja-only" lang="en"> (Japanese)</span></a></div><div><p>Learn and look up</p><a href="../../yogo.html" hreflang="ja">Glossary<span class="ja-only" lang="en"> (Japanese)</span></a><a href="../../mondai.html" hreflang="ja">Quiz<span class="ja-only" lang="en"> (Japanese)</span></a><a href="../sim/index.html">Simulator (CPA, allocation, curves)</a><a href="../kaisetsu/index.html">Notes</a><a href="../../search.html" hreflang="ja">Site search<span class="ja-only" lang="en"> (Japanese)</span></a><a href="../mcp.html">Use the Ad Ops MCP</a></div><div><p>Other platforms</p><a href="../baitai/index.html">All platforms</a><a href="../baitai/meta/index.html">Meta</a><a href="../baitai/lineyahoo/index.html">LINE Yahoo</a><a href="../baitai/chatgpt/index.html">ChatGPT</a></div></div></div><div class="dir-bot"><span class="status"><i></i>2026-11-30</span><span>Unofficial notes compiled by an individual. This is not official material from Google, Meta, LINE Yahoo or OpenAI. Before you change settings or upload ads, confirm them in each platform's official help. Numbers and rules are as of each page's checked date. This page was built on 2026-11-30.</span></div></footer>
+<script>
+document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){var o=b.dataset.state!=='1';
+ document.querySelectorAll('details').forEach(function(d){if(!d.hidden)d.open=o});b.dataset.state=o?'1':'0';b.textContent=o?'Collapse all':'Expand all'})});
+document.querySelectorAll('.dg-filt button').forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f;
+ document.querySelectorAll('.dg-filt button').forEach(function(x){x.classList.toggle('on',x===b)});
+ document.querySelectorAll('[data-st]').forEach(function(e){e.classList.toggle('off',!!f&&e.dataset.st.split(' ').indexOf(f)<0)});
+ var bar=document.getElementById('fbar');if(!bar){bar=document.createElement('div');bar.id='fbar';bar.className='dg-fbar';document.body.appendChild(bar);}
+ if(f){bar.innerHTML=f+' rules only ('+document.querySelectorAll('.rcard:not(.off)').length+' shown) <button type="button">Show all</button>';bar.hidden=false;
+  bar.querySelector('button').onclick=function(){document.querySelector('.dg-filt button[data-f=""]').click()};}else{bar.hidden=true;}})});
+document.querySelectorAll('.tbl .tv').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode;var c=t.classList.toggle('k-plain');t.classList.toggle('k-cards',!c);b.textContent=c?'View as cards':'View as table'})});
+(function(){var pr=document.querySelector('.prose');if(!pr)return;var hs=[].slice.call(pr.querySelectorAll('h2[id],h3[id]'));if(hs.filter(function(h){return h.tagName==='H2'}).length<3)return;
+ var b=document.createElement('button');b.type='button';b.className='toc-btn';b.textContent='Contents';var p=document.createElement('nav');p.className='toc-pan';p.hidden=true;p.setAttribute('aria-label','On this page');
+ p.innerHTML=hs.map(function(h){return '<a class="'+h.tagName.toLowerCase()+'" href="#'+h.id+'">'+h.textContent.replace(/^\s+|\s+$/g,'')+'</a>'}).join('');
+ var top=document.createElement('a');top.className='toc-top';top.href='#';top.textContent='↑ Back to top';
+ document.body.appendChild(p);document.body.appendChild(b);document.body.appendChild(top);
+ b.addEventListener('click',function(){p.hidden=!p.hidden});p.addEventListener('click',function(e){if(e.target.tagName==='A')p.hidden=true});
+ var links=[].slice.call(p.querySelectorAll('a'));function spy(){var cur=null;hs.forEach(function(h,i){if(h.getBoundingClientRect().top<120)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  b.textContent=cur===null?'Contents':'Contents · '+hs[cur].textContent.replace(/^\s+|\s+$/g,'').slice(0,18);}
+ window.addEventListener('scroll',spy,{passive:true});spy();})();
+document.addEventListener('keydown',function(e){if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){var q=document.getElementById('sq-all');if(q){e.preventDefault();q.focus()}else{location.href=document.querySelector('.brand').getAttribute('href').replace('index.html','search.html')}}});
+if(location.hash){var t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t&&t.tagName==='DETAILS')t.open=true;}
+
+(function(){var K='opsmap-lang',h=document.documentElement.lang;
+ document.querySelectorAll('a.lang-sw').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem(K,a.getAttribute('data-lang'))}catch(e){}})});
+})();
+</script>
+</body></html>

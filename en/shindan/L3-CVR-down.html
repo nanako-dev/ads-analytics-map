@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conversion rate went down | Ad Ops Map</title>
+
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="../assets/site.css?v=1796014155">
+<link rel="alternate" hreflang="ja" href="../../shindan/L3-CVR-down.html"><link rel="alternate" hreflang="en" href="../shindan/L3-CVR-down.html">
+</head><body>
+<div class="signal">Unofficial personal notes · built 2026-11-30 from the knowledge base · Based on checks done in Japan (Japanese help pages and ad screens). Rules can differ in your country.</div>
+<header class="nav"><div class="nav-in"><a class="brand" href="../index.html"><i></i>Ad Ops Map</a><nav><a href="../index.html">Home</a><a href="../shindan/index.html" class="on">Symptoms</a><a href="../kata/index.html">Playbook</a><a href="../shikiichi.html">Thresholds</a><a href="../shiyou.html">Rules</a><a href="../../yogo.html" hreflang="ja">Glossary<span class="ja-only" lang="en"> (JA)</span></a><a href="../../mondai.html" hreflang="ja">Quiz<span class="ja-only" lang="en"> (JA)</span></a><a href="../menu/index.html">Menu</a><a href="../../check/index.html" hreflang="ja">Check<span class="ja-only" lang="en"> (JA)</span></a><a href="../sim/index.html">Simulator</a><a href="../kaisetsu/index.html">Notes</a><a href="../baitai/index.html">Platforms</a><a href="../mcp.html">MCP</a><a href="../../search.html" hreflang="ja">Search<span class="ja-only" lang="en"> (JA)</span></a></nav><a class="lang-sw" href="../../shindan/L3-CVR-down.html" hreflang="ja" lang="ja" data-lang="ja" title="Go to this page in Japanese"><span>JA</span> 日本語</a></div></header>
+<main>
+<p class="crumb"><a href="../index.html">Home</a> / <a href="index.html">Symptoms</a> / L3 成果 / CVR-下</p>
+<section class="hero"><div><p class="tag">[ SYMPTOM / L3 · CVR ↓ ]</p><h1>Conversion rate<br><mark>went down</mark></h1>
+<p class="lead">Before jumping to a fix, check each step from the top down. Source section: "Conversion rate (CVR) — the most important"</p>
+<div class="acts"><a class="btn" href="#learn">See figures ›</a><a class="btn ghost" href="#check">Check order ›</a><a class="btn ghost" href="#tree">Cause tree ›</a></div></div>
+<div class="stats"><div><b>23</b><span>Cause</span></div><div><b>5</b><span>Category</span></div><div><b>18</b><span>Official basis</span></div><div><b>18</b><span>Rule of thumb</span></div></div></section>
+<nav class="quick" aria-label="Practical shortcut"><span>Practical shortcut</span><a href="#flow">Order to narrow down</a><a href="#tree">Cause tree</a><a href="#rows">How to check each cause (23)</a><a href="#src">Source</a></nav>
+<div class="ribbon" aria-hidden="true"><i style="left:4%;width:9%"></i><i class="p" style="left:16%;width:3%"></i><i style="left:41%;width:14%"></i><i class="s" style="left:63%;width:20%"></i><i style="left:88%;width:5%"></i></div>
+<section class="sec" id="learn"><p class="num">01</p><div><h2>See it in a figure: what it means when Conversion rate went down</h2><p class="desc">Items that are the same on both sides are in the same position and size. Only what changed is green.</p><div class="cc"><p class="cc-ex">Learning example (numbers are made up; same starting point as the flow figure on the home page)</p><div class="cc-g"><div class="cc-s"><p class="cc-l">Last month</p><div class="cc-row same"><span class="k">Ad spend</span><b>¥10,000</b></div><div class="cc-row same"><span class="k">Clicks</span><b>100</b><em>CPC ¥100</em></div><div class="cc-row diff"><span class="k">Conversions</span><b>2</b></div><div class="cc-row diff big"><span class="k">Conversion rate (CVR)</span><b>2%</b><span class="bar"><i style="width:100%"></i></span><em>2 ÷ 100</em></div></div><div class="cc-mid" aria-hidden="true">→</div><div class="cc-s"><p class="cc-l">This month</p><div class="cc-row same"><span class="k">Ad spend</span><b>¥10,000</b></div><div class="cc-row same"><span class="k">Clicks</span><b>100</b><em>CPC ¥100</em></div><div class="cc-row diff"><span class="k">Conversions</span><b>1</b></div><div class="cc-row diff big"><span class="k">Conversion rate (CVR)</span><b>1%</b><span class="bar"><i style="width:50%"></i></span><em>1 ÷ 100</em></div></div></div><p class="cc-k"><b>Same</b>: gray rows　<b>Changed</b>: green rows</p><p class="cc-take">Even with the same clicks, if conversions drop from 2 to 1, CVR halves from 2% to 1%. With the same spend, CPA doubles from ¥5,000 to ¥10,000.</p></div></div></section>
+<section class="sec" id="check"><p class="num">02</p><div><h2>For your own account, check in this order</h2><p class="desc">Go from the top down. If an upper step is the cause, you can't trust the numbers in the lower steps (the same as the "Order to narrow down" below).</p><ol class="steps chk"><li><span class="n">①</span><div><b>Measurement, aggregation, date ranges</b><p><span class="lk">First screen and columns to check</span>[目標] &gt; [概要] と各コンバージョン アクションのステータス（「有効」「要確認」「設定が不適切」「コンバージョンを待機中」）。「コンバージョン」列と「すべてのコンバージョン」列を並べ、分類 &gt;「コンバージョン アクション」で、どのアクションが動いたかを見る。比べる期間が遅れの日数を除いているか。「コンバージョンまでの日数」</p></div></li><li><span class="n">②</span><div><b>Changes you made</b><p><span class="lk">First screen and columns to check</span>[Change history] (bid strategy, target, budget, keywords, match types, negatives, ads, final URLs, goal settings, AI Max settings). For landing page and site changes, your internal change log and GA4 annotations</p></div></li><li><span class="n">③</span><div><b>Platform-side changes</b><p><span class="lk">First screen and columns to check</span>キャンペーンの表の青い点線の数値 &gt;「説明を表示」。最適化案の自動適用の履歴。審査の状況（ポリシー マネージャー）。Google の更新情報（例: 2026-08-17 の予算制限つき目標入札の変更 <code>02§3</code>）</p></div></li><li><span class="n">④</span><div><b>Competitors</b><p><span class="lk">First screen and columns to check</span>[Auction insights] (impression share, overlap rate, position above rate). Actual search results, and competitors' landing pages, prices and campaigns</p></div></li><li><span class="n">⑤</span><div><b>Demand, seasons, the world</b><p><span class="lk">First screen and columns to check</span>Google Trends, same period last year, segments by day of week and time of day, and whether the rate for non-ad traffic in GA4 (organic search, direct) moved the same way</p></div></li><li><span class="n">⑥</span><div><b>LP and offer</b><p><span class="lk">First screen and columns to check</span>[Landing pages] report, GA4 key event rate by landing page and device, funnel exploration, PageSpeed Insights, an end-to-end check on a real device from ad → landing page → completion</p></div></li></ol><div class="ask"><p class="ts-l">Ask Claude (in Claude Code with <a href="https://github.com/nanako-dev/ochinana-ads-mcp" rel="noopener">ochinana_ads</a> registered; only Google Ads performance can be read)</p><p class="ts-q">"Check, in this order, why our account's Conversion rate went down last week."</p><p class="ts-tools">Claude uses <code>kb_logic_tree</code> (this symptom tree) to look up the order and criteria, then uses <code>get_performance</code>,<code>get_search_terms</code>,<code>run_checks</code> to read performance (read-only) and tells you at which step the change happened.<a href="../index.html#scenes">See how it connects ›</a></p></div></div></section>
+<section class="sec" id="funnel"><p class="num">03</p><div><h2>Where it drops off</h2><p class="desc">The cause categories laid over the steps from a click to being counted as a conversion.</p><div class="fig-box"><svg viewBox="0 0 960 360" class="fig" role="img" aria-label="Where it drops off: the steps from click to measurement, and the cause categories they map to">
+<text x="32.0" y="48" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">0</text>
+<text x="50.0" y="48" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="start">Clicked</text>
+<line x1="204.0" y1="30" x2="204.0" y2="320" stroke="#D9D9D9" stroke-dasharray="4 4"/>
+<text x="216.0" y="48" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">1</text>
+<text x="234.0" y="48" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="start">LP が表示された</text>
+<line x1="388.0" y1="30" x2="388.0" y2="320" stroke="#D9D9D9" stroke-dasharray="4 4"/>
+<text x="400.0" y="48" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">2</text>
+<text x="418.0" y="48" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="start">最初の操作を始めた</text>
+<line x1="572.0" y1="30" x2="572.0" y2="320" stroke="#D9D9D9" stroke-dasharray="4 4"/>
+<text x="584.0" y="48" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">3</text>
+<text x="602.0" y="48" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="start">入力・決済を完了した</text>
+<line x1="756.0" y1="30" x2="756.0" y2="320" stroke="#D9D9D9" stroke-dasharray="4 4"/>
+<text x="768.0" y="48" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">4</text>
+<text x="786.0" y="48" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="start">計測が成功した</text>
+<defs><linearGradient id="fgB" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#19E76E"/><stop offset="1" stop-color="#C9F7DC"/></linearGradient></defs>
+<path d="M 20.0 90.0 L 167.2 90.0 C 204.0 90.0 204.0 103.5 240.8 103.5 L 351.2 103.5 C 388.0 103.5 388.0 126.0 424.8 126.0 L 535.2 126.0 C 572.0 126.0 572.0 139.5 608.8 139.5 L 719.2 139.5 C 756.0 139.5 756.0 142.5 792.8 142.5 L 903.2 142.5 L 940.0 142.5 L 940.0 187.5 L 792.8 187.5 C 756.0 187.5 756.0 190.5 719.2 190.5 L 608.8 190.5 C 572.0 190.5 572.0 204.0 535.2 204.0 L 424.8 204.0 C 388.0 204.0 388.0 226.5 351.2 226.5 L 240.8 226.5 C 204.0 226.5 204.0 240.0 167.2 240.0 L 20.0 240.0 Z" fill="url(#fgB)" stroke="#0B8F45" stroke-width="1"/>
+<line x1="112.0" y1="240.0" x2="112.0" y2="256" stroke="#4D4D4D" stroke-width="1"/>
+<circle cx="112.0" cy="240.0" r="4" fill="#0B8F45"/>
+<rect x="59.0" y="256" width="106" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="112.0" y="272.5" font-family="'Noto Sans JP',sans-serif" font-size="12" font-weight="600" fill="#000000" text-anchor="middle">B 流入の質 7</text>
+<line x1="296.0" y1="226.5" x2="296.0" y2="256" stroke="#4D4D4D" stroke-width="1"/>
+<circle cx="296.0" cy="226.5" r="4" fill="#0B8F45"/>
+<rect x="232.0" y="256" width="128" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="296.0" y="272.5" font-family="'Noto Sans JP',sans-serif" font-size="12" font-weight="600" fill="#000000" text-anchor="middle">C 広告と LP 5</text>
+<line x1="664.0" y1="190.5" x2="664.0" y2="256" stroke="#4D4D4D" stroke-width="1"/>
+<circle cx="664.0" cy="190.5" r="4" fill="#0B8F45"/>
+<rect x="611.0" y="256" width="106" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="664.0" y="272.5" font-family="'Noto Sans JP',sans-serif" font-size="12" font-weight="600" fill="#000000" text-anchor="middle">D 提供内容 1</text>
+<line x1="848.0" y1="187.5" x2="848.0" y2="256" stroke="#4D4D4D" stroke-width="1"/>
+<circle cx="848.0" cy="187.5" r="4" fill="#0B8F45"/>
+<rect x="789.5" y="256" width="117" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="848.0" y="272.5" font-family="'Noto Sans JP',sans-serif" font-size="12" font-weight="600" fill="#000000" text-anchor="middle">A 計測・集計 7</text>
+<path d="M 28 324 v 8 H 932 v -8" fill="none" stroke="#4D4D4D"/>
+<text x="480.0" y="348" font-family="'Noto Sans JP',sans-serif" font-size="12" font-weight="500" fill="#4D4D4D" text-anchor="middle">E 競合・需要・世の中 3 — affects every stage (external environment)</text>
+</svg></div><p class="cap">[ Fig. ] Band widths are examples for explanation. The mapping of categories to steps is Claude's own organization [Guess]. Step names come from the breakdown formula in L3 §0-1</p></div></section>
+<section class="sec" id="flow"><p class="num">04</p><div><h2>Order to narrow down</h2><p class="desc">Start at STEP 1 and move right. Source: This section's "narrow down first" order.</p><div class="fig-box"><svg viewBox="0 0 960 284" class="fig" role="img" aria-label="Order to narrow down: if a step above matches, look at the causes in that category. If not, go to the next step">
+<rect x="20.0" y="40" width="131.7" height="104" rx="0" fill="#000000" stroke="#000000"/>
+<text x="32.0" y="64" font-family="'Chivo Mono',monospace" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="start">STEP 1</text>
+<text x="32.0" y="90" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">Measure</text>
+<text x="32.0" y="109" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">ment, a</text>
+<text x="32.0" y="128" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">ggrega…</text>
+<line x1="153.7" y1="92" x2="171.7" y2="92" stroke="#4D4D4D" stroke-width="1.25"/>
+<path d="M175.7 92 l-6 -4 v8 z" fill="#4D4D4D"/>
+<line x1="85.8" y1="144" x2="85.8" y2="180" stroke="#0B8F45" stroke-dasharray="4 4"/>
+<text x="91.8" y="166" font-family="'Noto Sans JP',sans-serif" font-size="10.5" font-weight="500" fill="#4D4D4D" text-anchor="start">Applies</text>
+<rect x="28.0" y="188" width="115.7" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="85.8" y="204.5" font-family="'Noto Sans JP',sans-serif" font-size="11.5" font-weight="600" fill="#000000" text-anchor="middle">A 計測・集計</text>
+<rect x="177.7" y="40" width="131.7" height="104" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="189.7" y="64" font-family="'Chivo Mono',monospace" font-size="10.5" font-weight="600" fill="#0B8F45" text-anchor="start">STEP 2</text>
+<text x="189.7" y="90" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">Changes</text>
+<text x="189.7" y="109" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start"> you ma</text>
+<text x="189.7" y="128" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">de</text>
+<line x1="311.3" y1="92" x2="329.3" y2="92" stroke="#4D4D4D" stroke-width="1.25"/>
+<path d="M333.3 92 l-6 -4 v8 z" fill="#4D4D4D"/>
+<line x1="243.5" y1="144" x2="243.5" y2="180" stroke="#0B8F45" stroke-dasharray="4 4"/>
+<text x="249.5" y="166" font-family="'Noto Sans JP',sans-serif" font-size="10.5" font-weight="500" fill="#4D4D4D" text-anchor="start">Applies</text>
+<rect x="185.7" y="188" width="115.7" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="243.5" y="204.5" font-family="'Noto Sans JP',sans-serif" font-size="11.5" font-weight="600" fill="#000000" text-anchor="middle">B Traffic…</text>
+<rect x="185.7" y="218" width="115.7" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="243.5" y="234.5" font-family="'Noto Sans JP',sans-serif" font-size="11.5" font-weight="600" fill="#000000" text-anchor="middle">C Ads and…</text>
+<rect x="335.3" y="40" width="131.7" height="104" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="347.3" y="64" font-family="'Chivo Mono',monospace" font-size="10.5" font-weight="600" fill="#0B8F45" text-anchor="start">STEP 3</text>
+<text x="347.3" y="90" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">Platfor</text>
+<text x="347.3" y="109" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">m-side </text>
+<text x="347.3" y="128" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">changes</text>
+<line x1="469.0" y1="92" x2="487.0" y2="92" stroke="#4D4D4D" stroke-width="1.25"/>
+<path d="M491.0 92 l-6 -4 v8 z" fill="#4D4D4D"/>
+<line x1="401.2" y1="144" x2="401.2" y2="180" stroke="#0B8F45" stroke-dasharray="4 4"/>
+<text x="407.2" y="166" font-family="'Noto Sans JP',sans-serif" font-size="10.5" font-weight="500" fill="#4D4D4D" text-anchor="start">Applies</text>
+<rect x="343.3" y="188" width="115.7" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="401.2" y="204.5" font-family="'Noto Sans JP',sans-serif" font-size="11.5" font-weight="600" fill="#000000" text-anchor="middle">B Traffic…</text>
+<rect x="343.3" y="218" width="115.7" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="401.2" y="234.5" font-family="'Noto Sans JP',sans-serif" font-size="11.5" font-weight="600" fill="#000000" text-anchor="middle">E 競合・需要・世…</text>
+<rect x="493.0" y="40" width="131.7" height="104" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="505.0" y="64" font-family="'Chivo Mono',monospace" font-size="10.5" font-weight="600" fill="#0B8F45" text-anchor="start">STEP 4</text>
+<text x="505.0" y="90" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">Competi</text>
+<text x="505.0" y="109" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">tors</text>
+<line x1="626.7" y1="92" x2="644.7" y2="92" stroke="#4D4D4D" stroke-width="1.25"/>
+<path d="M648.7 92 l-6 -4 v8 z" fill="#4D4D4D"/>
+<line x1="558.8" y1="144" x2="558.8" y2="180" stroke="#0B8F45" stroke-dasharray="4 4"/>
+<text x="564.8" y="166" font-family="'Noto Sans JP',sans-serif" font-size="10.5" font-weight="500" fill="#4D4D4D" text-anchor="start">Applies</text>
+<rect x="501.0" y="188" width="115.7" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="558.8" y="204.5" font-family="'Noto Sans JP',sans-serif" font-size="11.5" font-weight="600" fill="#000000" text-anchor="middle">E 競合・需要・世…</text>
+<rect x="650.7" y="40" width="131.7" height="104" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="662.7" y="64" font-family="'Chivo Mono',monospace" font-size="10.5" font-weight="600" fill="#0B8F45" text-anchor="start">STEP 5</text>
+<text x="662.7" y="90" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">Demand,</text>
+<text x="662.7" y="109" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start"> season</text>
+<text x="662.7" y="128" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">s, the…</text>
+<line x1="784.3" y1="92" x2="802.3" y2="92" stroke="#4D4D4D" stroke-width="1.25"/>
+<path d="M806.3 92 l-6 -4 v8 z" fill="#4D4D4D"/>
+<line x1="716.5" y1="144" x2="716.5" y2="180" stroke="#0B8F45" stroke-dasharray="4 4"/>
+<text x="722.5" y="166" font-family="'Noto Sans JP',sans-serif" font-size="10.5" font-weight="500" fill="#4D4D4D" text-anchor="start">Applies</text>
+<rect x="658.7" y="188" width="115.7" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="716.5" y="204.5" font-family="'Noto Sans JP',sans-serif" font-size="11.5" font-weight="600" fill="#000000" text-anchor="middle">E 競合・需要・世…</text>
+<rect x="808.3" y="40" width="131.7" height="104" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="820.3" y="64" font-family="'Chivo Mono',monospace" font-size="10.5" font-weight="600" fill="#0B8F45" text-anchor="start">STEP 6</text>
+<text x="820.3" y="90" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">LP and </text>
+<text x="820.3" y="109" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="start">offer</text>
+<line x1="874.2" y1="144" x2="874.2" y2="180" stroke="#0B8F45" stroke-dasharray="4 4"/>
+<text x="880.2" y="166" font-family="'Noto Sans JP',sans-serif" font-size="10.5" font-weight="500" fill="#4D4D4D" text-anchor="start">Applies</text>
+<rect x="816.3" y="188" width="115.7" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="874.2" y="204.5" font-family="'Noto Sans JP',sans-serif" font-size="11.5" font-weight="600" fill="#000000" text-anchor="middle">C Ads and…</text>
+<rect x="816.3" y="218" width="115.7" height="24" rx="0" fill="#FFFFFF" stroke="#000000"/>
+<text x="874.2" y="234.5" font-family="'Noto Sans JP',sans-serif" font-size="11.5" font-weight="600" fill="#000000" text-anchor="middle">D Offer</text>
+<text x="20" y="276" font-family="'Noto Sans JP',sans-serif" font-size="11" font-weight="400" fill="#676E64" text-anchor="start">If not, move right. The mapping of steps to categories is Claude's own organization [Guess]</text>
+</svg></div></div></section>
+<section class="sec" id="tree"><p class="num">05</p><div><h2>Cause tree</h2><p class="desc">Causes grouped by category. Click a cause to jump to how to check it and the fixes. Grouping: Tree in the text.</p><div class="fig-box"><svg viewBox="0 0 960 661" class="fig" role="img" aria-label="Cause tree for Conversion rate dropped (5 categories, 23 causes)">
+<rect x="20" y="302.5" width="150" height="56" rx="0" fill="#000000"/>
+<text x="36" y="326.5" font-family="'Noto Sans JP',sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">Conversion rate</text>
+<text x="36" y="346.5" font-family="'Noto Sans JP',sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">went down</text>
+<path d="M 170 330.5 C 195 330.5 175 112.5 200 112.5" fill="none" stroke="#000000" stroke-width="1.25"/>
+<rect x="200" y="95.5" width="190" height="34" rx="0" fill="#F5F8F4" stroke="#000000"/>
+<text x="212" y="117.5" font-family="'Chivo Mono',monospace" font-size="12" font-weight="700" fill="#0B8F45" text-anchor="start">A</text>
+<text x="232" y="117.5" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="start">計測・集計</text>
+<text x="378" y="117.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="end">7</text>
+<path d="M 390 112.5 C 410 112.5 410 33.5 430 33.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-01">
+<text x="436" y="37.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#01</text>
+<text x="472" y="38.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">You are looking at the last f…</text>
+<circle cx="900" cy="33.5" r="4.5" fill="#19E76E"/>
+</a>
+<path d="M 390 112.5 C 410 112.5 410 60.5 430 60.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-02">
+<text x="436" y="64.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#02</text>
+<text x="472" y="65.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">The tag broke or disappeared …</text>
+<circle cx="900" cy="60.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="60.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 112.5 C 410 112.5 410 87.5 430 87.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-03">
+<text x="436" y="91.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#03</text>
+<text x="472" y="92.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">Changes to the consent banner…</text>
+<circle cx="900" cy="87.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="87.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 112.5 C 410 112.5 410 114.5 430 114.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-04">
+<text x="436" y="118.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#04</text>
+<text x="472" y="119.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">gclid, gbraid or wbraid was d…</text>
+<circle cx="900" cy="114.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="114.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 112.5 C 410 112.5 410 141.5 430 141.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-05">
+<text x="436" y="145.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#05</text>
+<text x="472" y="146.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">You changed the conversion de…</text>
+<circle cx="900" cy="141.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="141.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 112.5 C 410 112.5 410 168.5 430 168.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-06">
+<text x="436" y="172.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#06</text>
+<text x="472" y="173.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">The GA4 link broke, a key eve…</text>
+<circle cx="900" cy="168.5" r="4.5" fill="#19E76E"/>
+</a>
+<path d="M 390 112.5 C 410 112.5 410 195.5 430 195.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-07">
+<text x="436" y="199.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#07</text>
+<text x="472" y="200.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">You fixed double counting or …</text>
+<circle cx="900" cy="195.5" r="4.5" fill="none" stroke="#676E64"/>
+</a>
+<path d="M 170 330.5 C 195 330.5 175 301.5 200 301.5" fill="none" stroke="#000000" stroke-width="1.25"/>
+<rect x="200" y="284.5" width="190" height="34" rx="0" fill="#F5F8F4" stroke="#000000"/>
+<text x="212" y="306.5" font-family="'Chivo Mono',monospace" font-size="12" font-weight="700" fill="#0B8F45" text-anchor="start">B</text>
+<text x="232" y="306.5" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="start">Traffic q…</text>
+<text x="378" y="306.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="end">7</text>
+<path d="M 390 301.5 C 410 301.5 410 222.5 430 222.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-08">
+<text x="436" y="226.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#08</text>
+<text x="472" y="227.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">Search terms broadened (added…</text>
+<circle cx="900" cy="222.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="222.5" r="4.5" fill="#5B8DEF"/>
+<circle cx="928" cy="222.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 301.5 C 410 301.5 410 249.5 430 249.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-09">
+<text x="436" y="253.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#09</text>
+<text x="472" y="254.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">Placements broadened (search …</text>
+<circle cx="900" cy="249.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="249.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 301.5 C 410 301.5 410 276.5 430 276.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-10">
+<text x="436" y="280.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#10</text>
+<text x="472" y="281.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">The audience mix changed (mor…</text>
+<circle cx="900" cy="276.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="276.5" r="4.5" fill="none" stroke="#676E64"/>
+</a>
+<path d="M 390 301.5 C 410 301.5 410 303.5 430 303.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-11">
+<text x="436" y="307.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#11</text>
+<text x="472" y="308.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">The device, location or time-…</text>
+<circle cx="900" cy="303.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="303.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 301.5 C 410 301.5 410 330.5 430 330.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-12">
+<text x="436" y="334.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#12</text>
+<text x="472" y="335.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">The share of branded searches…</text>
+<circle cx="900" cy="330.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 301.5 C 410 301.5 410 357.5 430 357.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-13">
+<text x="436" y="361.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#13</text>
+<text x="472" y="362.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">You raised the budget, loosen…</text>
+<circle cx="900" cy="357.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="357.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 301.5 C 410 301.5 410 384.5 430 384.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-14">
+<text x="436" y="388.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#14</text>
+<text x="472" y="389.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">More bots, accidental clicks …</text>
+<circle cx="900" cy="384.5" r="4.5" fill="#19E76E"/>
+</a>
+<path d="M 170 330.5 C 195 330.5 175 463.5 200 463.5" fill="none" stroke="#000000" stroke-width="1.25"/>
+<rect x="200" y="446.5" width="190" height="34" rx="0" fill="#F5F8F4" stroke="#000000"/>
+<text x="212" y="468.5" font-family="'Chivo Mono',monospace" font-size="12" font-weight="700" fill="#0B8F45" text-anchor="start">C</text>
+<text x="232" y="468.5" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="start">Ads and l…</text>
+<text x="378" y="468.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="end">5</text>
+<path d="M 390 463.5 C 410 463.5 410 411.5 430 411.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-15">
+<text x="436" y="415.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#15</text>
+<text x="472" y="416.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">The ad&#x27;s promise doesn&#x27;t matc…</text>
+<circle cx="900" cy="411.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="411.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 463.5 C 410 463.5 410 438.5 430 438.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-16">
+<text x="436" y="442.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#16</text>
+<text x="472" y="443.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">You changed the landing page …</text>
+<circle cx="900" cy="438.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 463.5 C 410 463.5 410 465.5 430 465.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-17">
+<text x="436" y="469.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#17</text>
+<text x="472" y="470.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">Landing page bugs or slower l…</text>
+<circle cx="900" cy="465.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="465.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 463.5 C 410 463.5 410 492.5 430 492.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-18">
+<text x="436" y="496.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#18</text>
+<text x="472" y="497.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">Forms, payment, the cart, the…</text>
+<circle cx="900" cy="492.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="492.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 463.5 C 410 463.5 410 519.5 430 519.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-19">
+<text x="436" y="523.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#19</text>
+<text x="472" y="524.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">Adding A/B testing or LPO too…</text>
+<circle cx="900" cy="519.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="519.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 170 330.5 C 195 330.5 175 544.5 200 544.5" fill="none" stroke="#000000" stroke-width="1.25"/>
+<rect x="200" y="533.0" width="190" height="23" rx="0" fill="#F5F8F4" stroke="#000000"/>
+<text x="212" y="549.5" font-family="'Chivo Mono',monospace" font-size="12" font-weight="700" fill="#0B8F45" text-anchor="start">D</text>
+<text x="232" y="549.5" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="start">Offer</text>
+<text x="378" y="549.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="end">1</text>
+<path d="M 390 544.5 C 410 544.5 410 546.5 430 546.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-20">
+<text x="436" y="550.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#20</text>
+<text x="472" y="551.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">Price increases, a promotion …</text>
+<circle cx="900" cy="546.5" r="4.5" fill="#FFA9FD"/>
+<circle cx="914" cy="546.5" r="4.5" fill="none" stroke="#676E64"/>
+</a>
+<path d="M 170 330.5 C 195 330.5 175 598.5 200 598.5" fill="none" stroke="#000000" stroke-width="1.25"/>
+<rect x="200" y="581.5" width="190" height="34" rx="0" fill="#F5F8F4" stroke="#000000"/>
+<text x="212" y="603.5" font-family="'Chivo Mono',monospace" font-size="12" font-weight="700" fill="#0B8F45" text-anchor="start">E</text>
+<text x="232" y="603.5" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="start">競合・需要・世の中</text>
+<text x="378" y="603.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="end">3</text>
+<path d="M 390 598.5 C 410 598.5 410 573.5 430 573.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-21">
+<text x="436" y="577.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#21</text>
+<text x="472" y="578.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">Competitors cut prices, offer…</text>
+<circle cx="900" cy="573.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 598.5 C 410 598.5 410 600.5 430 600.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-22">
+<text x="436" y="604.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#22</text>
+<text x="472" y="605.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">End of peak season, long holi…</text>
+<circle cx="900" cy="600.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="600.5" r="4.5" fill="#FFA9FD"/>
+</a>
+<path d="M 390 598.5 C 410 598.5 410 627.5 430 627.5" fill="none" stroke="#B9C2B4"/>
+<a href="#CVR-下-23">
+<text x="436" y="631.5" font-family="'Chivo Mono',monospace" font-size="11" font-weight="500" fill="#676E64" text-anchor="start">#23</text>
+<text x="472" y="632.0" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="400" fill="#000000" text-anchor="start">What automated bidding is cha…</text>
+<circle cx="900" cy="627.5" r="4.5" fill="#19E76E"/>
+<circle cx="914" cy="627.5" r="4.5" fill="#FFA9FD"/>
+</a>
+</svg></div><p class="cap">[ Basis ] <span class="lg"><i class="d d-off"></i>Official <b>18</b></span><span class="lg"><i class="d d-dat"></i>Data <b>1</b></span><span class="lg"><i class="d d-exp"></i>Rule of thumb <b>18</b></span><span class="lg"><i class="d d-inf"></i>Guess <b>3</b></span></p></div></section>
+<section class="sec" id="rows"><p class="num">06</p><div><h2>How to check each cause <button data-open class="btn sm">Expand all</button></h2><div class="toolbar"><div class="seg" role="group" aria-label="Filter by category"><button class="on" data-f="all">All 23</button><button data-f="A">A 計測・集計</button><button data-f="B">B Traffic…</button><button data-f="C">C Ads and…</button><button data-f="D">D Offer</button><button data-f="E">E 競合・需要・世…</button></div></div><div class="rows"><details class="fr" id="CVR-下-01" data-g="A"><summary><span class="rid">CVR-下-01</span><span class="rg">A</span><span class="rw">You are looking at the last few days, and conversions haven&#x27;t come in yet (conversion lag, waiting for GA4 imports, waiting for modeled conversions)</span><span class="rd"><i class="d d-off"></i></span></summary>
+<div class="why">Conversions are counted on the click date. The cost is in, but conversions are added later</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Measure your own lag with &quot;Days to conversion&quot;. Check unreported forecasts and the chart markers in the &quot;Bid strategy&quot; report. Look at the same period again a few days later</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Do nothing. Compare again with the lag days removed. In reports, label the latest days &quot;provisional&quot;</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>If you lower bids or targets without knowing about the lag, you tighten on top of automated bidding&#x27;s own correction and lose volume</p></div></div>
+<p class="src">Basis: 公式 6239119、00§7-3、06§1</p></details>
+<details class="fr" id="CVR-下-02" data-g="A"><summary><span class="rid">CVR-下-02</span><span class="rg">A</span><span class="rw">The tag broke or disappeared (site redesign, template swap, a GTM publishing mistake, a plugin update, a domain move)</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">Conversions happen but aren&#x27;t sent</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Is the status &quot;Misconfigured&quot; (設定が不適切), &quot;Needs attention&quot; (要確認) or &quot;Awaiting conversions&quot; (コンバージョンを待機中)? Segment &gt; &quot;Conversion action&quot;: has only one action dropped to 0? Test a real send with Tag Assistant. Did GA4 or actual orders drop?</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Now: fix the tag. Add the broken period to a data exclusion (extend it earlier by the lag days). Takes time: set up a routine to check tracking after every site update</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Don&#x27;t make big changes to bids or structure while it is broken. Some say data exclusions barely work beyond 2 weeks</p></div></div>
+<p class="src">Basis: 公式 06§6、06§7、10370710／経験則 T2-5-10、T2-6-6〜6-8、T2-12-1</p></details>
+<details class="fr" id="CVR-下-03" data-g="A"><summary><span class="rid">CVR-下-03</span><span class="rg">A</span><span class="rw">Changes to the consent banner or Consent Mode settings, updated regional rules, browser tracking limits, wider use of ad blockers</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">Conversions from people who don&#x27;t consent can&#x27;t be measured directly. If ad cookies aren&#x27;t used, GA4 imported conversions also drop</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>A step in the rate on the consent change date. Is it skewed by location, browser or landing page (for example, only Safari drops)? Test the consent and no-consent paths separately on a real device</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Review consent defaults and CMP settings. Use Enhanced conversions, server-side tracking and offline imports alongside</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>If you only target Japan, the EU user consent policy doesn&#x27;t apply directly, but from 2026-06-15, collection of GA ad cookies is controlled only through Consent Mode</p></div></div>
+<p class="src">Basis: 公式 06§8／経験則 T2-8-12〜8-14、T2-12-11</p></details>
+<details class="fr" id="CVR-下-04" data-g="A"><summary><span class="rid">CVR-下-04</span><span class="rg">A</span><span class="rw">gclid, gbraid or wbraid was dropped (redirects, short URLs, tracking parameters overwritten, a form on another domain, multi-page forms, auto-tagging turned off)</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">Clicks and conversions aren&#x27;t linked, so conversions don&#x27;t reach Google Ads</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Is auto-tagging on? Open the ad&#x27;s final URL: does gclid remain in the URL after redirects? Is &quot;(not set)&quot; still showing in GA4? Does only iOS drop (by device)?</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Fix redirects, set up cross-domain tracking, the Conversion Linker</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>GA4 still counts them but only Google Ads drops, so look at this together with GAP-下</p></div></div>
+<p class="src">Basis: 公式 06§2、06§3／経験則 T2-8-10</p></details>
+<details class="fr" id="CVR-下-05" data-g="A"><summary><span class="rid">CVR-下-05</span><span class="rg">A</span><span class="rw">You changed the conversion definition (made only heavy conversions primary, reassigned goals, removed it from a custom goal, &quot;Every&quot; → &quot;One&quot;, shortened the conversion window)</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">The numerator shrinks. A definition change has nothing to do with real performance</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>[Change history] (goal and action settings). Did &quot;All conversions&quot; stay the same?</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>If the change was intended, reset the baseline. Evaluate from the change date onward</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Changing goals triggers &quot;Learning&quot; (shown for up to 7 days; &quot;7 to 14 days&quot; is not stated officially ❓). Performance settles after 1 to 2 conversion cycles. If you are cleaning up a flat setup, a dip of about 30 days is possible (経験則)</p></div></div>
+<p class="src">Basis: 公式 06§4、02§4（6263057、13020501）／経験則 T2-7-19</p></details>
+<details class="fr" id="CVR-下-06" data-g="A"><summary><span class="rid">CVR-下-06</span><span class="rg">A</span><span class="rw">The GA4 link broke, a key event was unmarked, permissions changed, the property was swapped</span><span class="rd"><i class="d d-off"></i></span></summary>
+<div class="why">The import source is gone</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>GA4 [Admin] &gt; Google Ads links, the key events list, the status of imported actions</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Restore the link. Imports don&#x27;t backfill, so the period while it was cut can&#x27;t be recovered</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>After you set up the import again, it takes 24 to 48 hours to appear as an option</p></div></div>
+<p class="src">Basis: 公式 06§2</p></details>
+<details class="fr" id="CVR-下-07" data-g="A"><summary><span class="rid">CVR-下-07</span><span class="rg">A</span><span class="rw">You fixed double counting or removed test and spam conversions (back to normal)</span><span class="rd"><i class="d d-inf"></i></span></summary>
+<div class="why">The inflation is gone</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>The fix date lines up with the step, and actual numbers (orders, CRM) didn&#x27;t change</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Do nothing. Reset the target to match reality</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>If the target CPA was set from results during the inflated period, being limited by the target thins out delivery</p></div></div>
+<p class="src">Basis: 推測 (the flip side of CVR-上-01)</p></details>
+<details class="fr" id="CVR-下-08" data-g="B"><summary><span class="rid">CVR-下-08</span><span class="rg">B</span><span class="rw">Search terms broadened (added broad match, AI Max search term matching, negatives removed or missing, close variants of keywords)</span><span class="rd"><i class="d d-off"></i><i class="d d-dat"></i><i class="d d-exp"></i></span></summary>
+<div class="why">More clicks from weak-intent or research searches (&quot;free&quot;, &quot;what is&quot;, &quot;jobs&quot;, &quot;how to&quot;, etc.)</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>[Search terms] report sorted by cost, 30 to 90 days. The match type column (&quot;AI Max&quot; etc.). Sort terms into &quot;keep / unsure / remove&quot;. The rate for newly appearing terms</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Now: negative keywords. Takes time: tighten match types, regroup ad groups, AI Max brand settings, URL exclusions and text guidelines</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Too many negatives can block good searches too. One test found most AI Max impressions produced 0 conversions</p></div></div>
+<p class="src">Basis: 公式 04§1、04§3／経験則 T5-129、T5-130、T2-11-5／データあり 03§9-2</p></details>
+<details class="fr" id="CVR-下-09" data-g="B"><summary><span class="rid">CVR-下-09</span><span class="rg">B</span><span class="rw">Placements broadened (search partners turned on, Display expansion on Search campaigns, a larger share of Display, YouTube and Gmail in Performance Max)</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">Non-search placements have weaker intent and more accidental clicks</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Segment &gt; &quot;Network (with search partners)&quot;, Performance Max channel performance, the placements report</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Turn off search partners, exclude placements. For Performance Max, since October 2026 there is a way to lower the priority of GDN and search partners</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Removing them cuts volume. Control over Performance Max is limited</p></div></div>
+<p class="src">Basis: 公式 10§4-3、10§8-1／経験則 T5-103</p></details>
+<details class="fr" id="CVR-下-10" data-g="B"><summary><span class="rid">CVR-下-10</span><span class="rg">B</span><span class="rw">The audience mix changed (more new users, remarketing lists expired or shrank, optimized targeting turned on)</span><span class="rd"><i class="d d-off"></i><i class="d d-inf"></i></span></summary>
+<div class="why">New users convert at a lower rate than existing customers and returning visitors</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>[Audiences] segments, new vs. returning in GA4, trends in list size, the new customer columns in Performance Max</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Set separate goals for new and existing customers (new customer acquisition goal, extra value). Fix list updates</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>If the goal is new customers, a lower rate may be expected (see 1-7)</p></div></div>
+<p class="src">Basis: 公式 10§2-2／推測</p></details>
+<details class="fr" id="CVR-下-11" data-g="B"><summary><span class="rid">CVR-下-11</span><span class="rg">B</span><span class="rw">The device, location or time-of-day mix changed (more smartphones, ads showing in unsupported areas, more late-night traffic)</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">Each segment has a different rate, so if the mix changes, the overall rate changes too</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Compare rate and mix by segment before and after, using segment &gt; &quot;Device&quot;, [Locations] (including the &quot;Presence&quot; and &quot;Interest&quot; settings) and [Ad schedule]</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>With Manual CPC, use bid adjustments. With automated bidding, exclude devices or locations, or limit the ad schedule</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Separate a change in mix from a drop in the rate within a segment (if it dropped within a segment, the cause is something else)</p></div></div>
+<p class="src">Basis: 公式 02§8／経験則 T5-104、T5-135</p></details>
+<details class="fr" id="CVR-下-12" data-g="B"><summary><span class="rid">CVR-下-12</span><span class="rg">B</span><span class="rw">The share of branded searches fell (the branded campaign ran short of budget, competitors bid on your brand, you excluded brand from Performance Max, you raised non-brand budget)</span><span class="rd"><i class="d d-exp"></i></span></summary>
+<div class="why">High-rate branded traffic shrinks and low-rate non-brand traffic grows</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Split branded and non-brand to get rate and mix. Branded impression share (some say below 90% is a sign competitors are bidding)</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Secure branded traffic as a defense. Evaluate branded and non-brand separately</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>If the non-brand rate hasn&#x27;t changed, it isn&#x27;t a problem</p></div></div>
+<p class="src">Basis: 経験則 T1-7-3、T1-7-7</p></details>
+<details class="fr" id="CVR-下-13" data-g="B"><summary><span class="rid">CVR-下-13</span><span class="rg">B</span><span class="rw">You raised the budget, loosened (raised) the Target CPA, lowered the Target ROAS, switched to Maximize conversions, or raised Manual CPC bids</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">It now buys lower-likelihood auctions too, so the marginal rate falls</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>[Change history], higher impression share, top of page rate, newly appearing search terms</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Expected if the goal is volume. Judge by whether CPA is within what you can accept</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Big target changes also hit cost and volume hard. Many suggest moving 10 to 20% at a time</p></div></div>
+<p class="src">Basis: 公式 02§3／経験則 T2-12-6、T2-12-8</p></details>
+<details class="fr" id="CVR-下-14" data-g="B"><summary><span class="rid">CVR-下-14</span><span class="rg">B</span><span class="rw">More bots, accidental clicks or fraudulent clicks</span><span class="rd"><i class="d d-off"></i></span></summary>
+<div class="why">Clicks with no conversions enter the denominator (the part not fully filtered out)</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>A rise in the &quot;Invalid clicks&quot; column, clicks bunched in certain locations, placements or times, sessions in GA4 with 0 seconds on site or no engagement</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Exclude placements and locations. If the spike continues, ask Google support to investigate</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Invalid click judgments can come in later, so wait a few days</p></div></div>
+<p class="src">Basis: 公式 06§7、42995</p></details>
+<details class="fr" id="CVR-下-15" data-g="C"><summary><span class="rid">CVR-下-15</span><span class="rg">C</span><span class="rw">The ad&#x27;s promise doesn&#x27;t match the landing page (ad text changed, text generated by text customization, final URL expansion landing people on pages you didn&#x27;t target, a perk still in the ad after the promotion ended)</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">What visitors expected differs from what they find, so they leave</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>The ad text change date, generated text in [Assets], the [Landing pages] report (which URLs people landed on), landing page experience by keyword</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Align the words, level of detail and main buttons between the ad and the landing page. URL exclusions, text guidelines, remove generated assets</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Turning off generated text may lower volume</p></div></div>
+<p class="src">Basis: 公式 00§6-3、03§1、07§4／経験則 T5-1〜T5-14、T5-111</p></details>
+<details class="fr" id="CVR-下-16" data-g="C"><summary><span class="rid">CVR-下-16</span><span class="rg">C</span><span class="rw">You changed the landing page (headline, layout, button position, form type or fields, how prices are shown)</span><span class="rd"><i class="d d-exp"></i></span></summary>
+<div class="why">Untested changes shift the rate. Changing the form type changes who converts at all</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Does the step line up with your internal change log or GA4 annotations? GA4 rate by landing page and device; which funnel step dropped</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Revert, or confirm with an A/B test</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>At low volume, a before/after comparison gets lost in chance (1-9)</p></div></div>
+<p class="src">Basis: 経験則 T5-138、T5-39、T5-140</p></details>
+<details class="fr" id="CVR-下-17" data-g="C"><summary><span class="rid">CVR-下-17</span><span class="rg">C</span><span class="rw">Landing page bugs or slower loading (heavier images or added scripts, server delays, broken layout on smartphones, a chat widget covering the button, broken links, 404s after a page move)</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">People leave before the page shows or before they can use it</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Open each final URL on a real device. PageSpeed Insights (field data and lab data), mobile-friendliness in the [Landing pages] report, bounce and engagement rate by landing page in GA4. Is the gap between ad clicks and GA4 sessions widening?</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Now: fix the bugs, fix redirects. Takes time: improve speed (compress images, remove unneeded scripts)</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Speed also affects landing page experience, which affects Quality Score and CPC</p></div></div>
+<p class="src">Basis: 公式 07§2／経験則 T5-38、T5-40〜T5-44</p></details>
+<details class="fr" id="CVR-下-18" data-g="C"><summary><span class="rid">CVR-下-18</span><span class="rg">C</span><span class="rw">Forms, payment, the cart, the booking system or the LINE integration broke, an outside service had an outage, input validation is too strict, a CAPTCHA was added</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">People can&#x27;t complete</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Submit all the way through on real devices (smartphone and PC, several browsers). Form &quot;start rate&quot;, &quot;completion rate&quot;, &quot;drop-off by field&quot; and &quot;input errors&quot;. Are leads reaching the CRM?</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Fix the bug. Put the outage period in a data exclusion</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>During the outage, automated bidding learns that &quot;this search doesn&#x27;t convert&quot;</p></div></div>
+<p class="src">Basis: 経験則 T5-35、T5-38、T5-139／公式 10276486</p></details>
+<details class="fr" id="CVR-下-19" data-g="C"><summary><span class="rid">CVR-下-19</span><span class="rg">C</span><span class="rw">Adding A/B testing or LPO tools (delays from synchronous tags, flicker, gclid lost in redirect tests, traffic sent to weak variants)</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">Pages load later, parameters drop, people flow to weak variants</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>A step at the test start date. Rate by variant. Did the rate on pages outside the test drop too?</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Switch to an asynchronous or server-side method, stop sending traffic to weak variants</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Stopping the test stops the learning too. Anti-flicker scripts slow perceived speed</p></div></div>
+<p class="src">Basis: 公式 07§3／経験則 T5-45</p></details>
+<details class="fr" id="CVR-下-20" data-g="D"><summary><span class="rid">CVR-下-20</span><span class="rg">D</span><span class="rw">Price increases, a promotion or perk ended, out of stock, a popular product discontinued, longer delivery times, a change in how prices are shown</span><span class="rd"><i class="d d-exp"></i><i class="d d-inf"></i></span></summary>
+<div class="why">Even the same person stops buying</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Dates of promotion, stock and price changes in your calendar. Rate by product (by product if you have a feed). Did the rate for non-ad traffic in GA4 drop too?</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Stop ads for out-of-stock products, consider bringing the perk back, remove ended perks from the ad text</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>A drop after a perk ends isn&#x27;t the ads underperforming. Don&#x27;t change the target suddenly</p></div></div>
+<p class="src">Basis: 経験則 T5-113、T3-11-12／推測</p></details>
+<details class="fr" id="CVR-下-21" data-g="E"><summary><span class="rid">CVR-下-21</span><span class="rg">E</span><span class="rw">Competitors cut prices, offer strong perks or enter the market, comparison sites grow, competitors bid on your brand name</span><span class="rd"><i class="d d-exp"></i></span></summary>
+<div class="why">You lose in comparisons. People click but buy elsewhere</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>New competitors in [Auction insights], higher overlap rate and position above rate. Actual search results, competitors&#x27; landing pages and prices</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Rethink the offer and message (price, perks, guarantee, speed). Make the difference clear in the ad text</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>If you lose in comparisons, raising bids won&#x27;t bring the rate back</p></div></div>
+<p class="src">Basis: 経験則 T5-117、T5-132</p></details>
+<details class="fr" id="CVR-下-22" data-g="E"><summary><span class="rid">CVR-下-22</span><span class="rg">E</span><span class="rw">End of peak season, long holidays (people research but don&#x27;t buy), before payday, the start of the month, weather, news, events that change behavior (tax filing season, elections, etc.)</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">The share of people still researching rises</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Same period last year, by day of week and date, Google Trends, the rate for non-ad traffic in GA4</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Leave normal seasonal swings to automated bidding. Use seasonality adjustments for short events</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>Reacting to seasonal drops with repeated fixes tends to make things worse</p></div></div>
+<p class="src">Basis: 公式 02§7／経験則 T5-131、T2-5-14</p></details>
+<details class="fr" id="CVR-下-23" data-g="E"><summary><span class="rid">CVR-下-23</span><span class="rg">E</span><span class="rw">What automated bidding is chasing changed (it went back to learning after a target, bid strategy or budget change; a platform bidding spec change; a modeling spec change)</span><span class="rd"><i class="d d-off"></i><i class="d d-exp"></i></span></summary>
+<div class="why">During learning it explores, so it also enters lower-likelihood auctions</div>
+<div class="mini"><div class="m m1"><em>1 Check</em><p>Status in the &quot;Bid strategy&quot; report (Learning, Limited), &quot;View explanations&quot;, Google&#x27;s product updates (for example, the 2026-08-17 change to target-based bidding under budget limits)</p></div><div class="arr">→</div><div class="m m2"><em>2 Fix</em><p>Wait until learning ends (7 days, 1 to 2 conversion cycles). Don&#x27;t keep making changes</p></div><div class="arr">→</div><div class="m m3"><em>3 Watch out</em><p>If you judge during learning and revert, learning restarts again</p></div></div>
+<p class="src">Basis: 公式 02§3、02§4、08§3-3／経験則 T2-12-5</p></details></div></div></section>
+<p class="cap" id="src">[ Source ] <i>logic tree L3: Logic tree for conversion metrics (conversion rate, conversions, CPA, conversion value and ROAS, gaps with GA4 or your own records, conversion quality)</i> §1 / Checked 2026-11-17 / The basis for each cause is in its row under "How to check each cause"</p>
+<div class="pager"><a class="btn ghost" href="L3-CVR-up.html">↑ Conversion rate 上がった ›</a><a class="btn ghost" href="index.html">All symptoms ›</a></div>
+<script>document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.seg button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.dataset.f;
+document.querySelectorAll('.fr').forEach(function(c){c.hidden=!(f==='all'||c.dataset.g===f)});});});</script>
+
+</main>
+<footer class="dir"><div class="dir-in"><div class="dir-brand"><a class="brand" href="../index.html"><i></i>Ad Ops Map</a><p>Notes that organize ad operations knowledge so you can look it up in figures and tables.</p></div><div class="dir-cols"><div><p>A number moved</p><a href="../shindan/index.html">All symptoms</a><a href="../shindan/L3-CVR-down.html">CVR went down</a><a href="../shindan/L3-CPA-up.html">CPA went up</a><a href="../shindan/L1-IMP-down.html">Impressions went down</a></div><div><p>Decide</p><a href="../menu/index.html">Choosing campaign types</a><a href="../../check/index.html" hreflang="ja">Pre-launch check<span class="ja-only" lang="en"> (Japanese)</span></a><a href="../kata/index.html">14 Playbook chapters</a><a href="../kata/06.html">State diagnosis</a><a href="../kata/07.html">Priorities</a><a href="../kata/08.html">Decision rules</a><a href="../kata/10.html">The problem-solving playbook</a></div><div><p>Numbers and specs</p><a href="../shikiichi.html">Thresholds</a><a href="../kata/90.html">List of equations</a><a href="../shiyou.html">Spec rules</a><a href="../../dekiru.html" hreflang="ja">Can / can't quick view<span class="ja-only" lang="en"> (Japanese)</span></a><a href="../kata/92.html">Conflicts and rulings</a><a href="../../kata/93.html" hreflang="ja">Open questions<span class="ja-only" lang="en"> (Japanese)</span></a></div><div><p>Learn and look up</p><a href="../../yogo.html" hreflang="ja">Glossary<span class="ja-only" lang="en"> (Japanese)</span></a><a href="../../mondai.html" hreflang="ja">Quiz<span class="ja-only" lang="en"> (Japanese)</span></a><a href="../sim/index.html">Simulator (CPA, allocation, curves)</a><a href="../kaisetsu/index.html">Notes</a><a href="../../search.html" hreflang="ja">Site search<span class="ja-only" lang="en"> (Japanese)</span></a><a href="../mcp.html">Use the Ad Ops MCP</a></div><div><p>Other platforms</p><a href="../baitai/index.html">All platforms</a><a href="../baitai/meta/index.html">Meta</a><a href="../baitai/lineyahoo/index.html">LINE Yahoo</a><a href="../baitai/chatgpt/index.html">ChatGPT</a></div></div></div><div class="dir-bot"><span class="status"><i></i>2026-11-30</span><span>Unofficial notes compiled by an individual. This is not official material from Google, Meta, LINE Yahoo or OpenAI. Before you change settings or upload ads, confirm them in each platform's official help. Numbers and rules are as of each page's checked date. This page was built on 2026-11-30.</span></div></footer>
+<script>
+document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){var o=b.dataset.state!=='1';
+ document.querySelectorAll('details').forEach(function(d){if(!d.hidden)d.open=o});b.dataset.state=o?'1':'0';b.textContent=o?'Collapse all':'Expand all'})});
+document.querySelectorAll('.dg-filt button').forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f;
+ document.querySelectorAll('.dg-filt button').forEach(function(x){x.classList.toggle('on',x===b)});
+ document.querySelectorAll('[data-st]').forEach(function(e){e.classList.toggle('off',!!f&&e.dataset.st.split(' ').indexOf(f)<0)});
+ var bar=document.getElementById('fbar');if(!bar){bar=document.createElement('div');bar.id='fbar';bar.className='dg-fbar';document.body.appendChild(bar);}
+ if(f){bar.innerHTML=f+' rules only ('+document.querySelectorAll('.rcard:not(.off)').length+' shown) <button type="button">Show all</button>';bar.hidden=false;
+  bar.querySelector('button').onclick=function(){document.querySelector('.dg-filt button[data-f=""]').click()};}else{bar.hidden=true;}})});
+document.querySelectorAll('.tbl .tv').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode;var c=t.classList.toggle('k-plain');t.classList.toggle('k-cards',!c);b.textContent=c?'View as cards':'View as table'})});
+(function(){var pr=document.querySelector('.prose');if(!pr)return;var hs=[].slice.call(pr.querySelectorAll('h2[id],h3[id]'));if(hs.filter(function(h){return h.tagName==='H2'}).length<3)return;
+ var b=document.createElement('button');b.type='button';b.className='toc-btn';b.textContent='Contents';var p=document.createElement('nav');p.className='toc-pan';p.hidden=true;p.setAttribute('aria-label','On this page');
+ p.innerHTML=hs.map(function(h){return '<a class="'+h.tagName.toLowerCase()+'" href="#'+h.id+'">'+h.textContent.replace(/^\s+|\s+$/g,'')+'</a>'}).join('');
+ var top=document.createElement('a');top.className='toc-top';top.href='#';top.textContent='↑ Back to top';
+ document.body.appendChild(p);document.body.appendChild(b);document.body.appendChild(top);
+ b.addEventListener('click',function(){p.hidden=!p.hidden});p.addEventListener('click',function(e){if(e.target.tagName==='A')p.hidden=true});
+ var links=[].slice.call(p.querySelectorAll('a'));function spy(){var cur=null;hs.forEach(function(h,i){if(h.getBoundingClientRect().top<120)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  b.textContent=cur===null?'Contents':'Contents · '+hs[cur].textContent.replace(/^\s+|\s+$/g,'').slice(0,18);}
+ window.addEventListener('scroll',spy,{passive:true});spy();})();
+document.addEventListener('keydown',function(e){if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){var q=document.getElementById('sq-all');if(q){e.preventDefault();q.focus()}else{location.href=document.querySelector('.brand').getAttribute('href').replace('index.html','search.html')}}});
+if(location.hash){var t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t&&t.tagName==='DETAILS')t.open=true;}
+
+(function(){var K='opsmap-lang',h=document.documentElement.lang;
+ document.querySelectorAll('a.lang-sw').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem(K,a.getAttribute('data-lang'))}catch(e){}})});
+})();
+</script>
+</body></html>
