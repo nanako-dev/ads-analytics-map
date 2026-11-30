@@ -2038,3 +2038,6 @@ html[lang=en] thead th{white-space:normal}
 .lang-sw.off{border-style:dashed;border-color:var(--tag-edge);color:var(--muted);background:var(--sage);cursor:not-allowed}
 .lang-sw.off:hover{background:var(--sage);color:var(--muted)}
 html[lang=en] .brand{white-space:nowrap}
+
+html[lang=en] .nav nav{gap:1px}
+html[lang=en] .nav nav a{padding:4px 7px}
